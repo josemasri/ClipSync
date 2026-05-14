@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM
+mac/.build/
+mac/.swiftpm/
+mac/Package.resolved
+mac/*.xcodeproj/xcuserdata/
+mac/*.xcworkspace/xcuserdata/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/captures/
+android/*.iml
+android/app/*.iml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OMC tooling
+.omc/

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClipSync</string>
+    <string name="accessibility_service_label">ClipSync Clipboard Watcher</string>
+    <string name="accessibility_service_description">Detects clipboard changes on this device so ClipSync can share copied text and images with your Mac. Required by Android 10+ for background clipboard reads.</string>
+    <string name="notification_channel_name">ClipSync</string>
+    <string name="notification_channel_description">Keeps the clipboard sync running</string>
+    <string name="status_not_paired">Not paired</string>
+    <string name="status_paired_accessibility_off">Paired — accessibility service required</string>
+    <string name="status_paired_running">Connected</string>
+    <string name="action_pair">Pair</string>
+    <string name="action_unpair">Unpair</string>
+    <string name="action_open_accessibility">Open accessibility settings</string>
+    <string name="action_scan_qr">Scan QR code</string>
+</resources>

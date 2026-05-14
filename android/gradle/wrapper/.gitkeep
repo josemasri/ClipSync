@@ -1,0 +1,2 @@
+# Run `gradle wrapper --gradle-version 8.10 --distribution-type bin` or `./bootstrap.sh`
+# to materialize gradle-wrapper.jar here. The binary itself is not checked in.
